@@ -1,0 +1,1 @@
+json { "name": "ClientRoute Web", "short_name": "ClientRoute", "start_url": "./index.html", "display": "standalone", "background_color": "#f8f9ff", "theme_color": "#fdd209" } 
